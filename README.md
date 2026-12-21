@@ -36,6 +36,9 @@ git clone --branch source --single-branch git@github.com:schrolemons/zero.github
 cd zero
 npm ci
 npx hexo g
+node --test tests/downloads.test.cjs
 ```
+
+源码修复分支的 Vercel 预览使用 npm 锁文件构建，只发布 `public/`。构建后检查两个“体系核心”页面的 PDF 下载和在线认知引导入口。`source` 分支仍关闭自动部署。
 
 主题以完整文件保存，包含当前的本地修改，克隆后无需额外初始化子模块。`node_modules`、`public`、`.deploy_git`、`db.json` 和本地编辑器缓存不纳入源码版本管理。
