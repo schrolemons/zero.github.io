@@ -1,5 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm ci --no-audit --no-fund --replace-registry-host=always",
+  "buildCommand": "TZ=Asia/Shanghai npm run build && node --test tests/downloads.test.cjs",
+  "outputDirectory": "public",
   "git": {
     "deploymentEnabled": {
       "source": false
